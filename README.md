@@ -1,4 +1,4 @@
-# Lab 1 - 223232 - Flutter Exam Schedule App
+# Flutter Exam Schedule App
 
 Flutter app that shows an exam schedule
 
